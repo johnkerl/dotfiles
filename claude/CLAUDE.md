@@ -107,3 +107,7 @@ When drafting PR review comments, use the `/jk-pr-review-checks` skill.
 - When the acronym or initialism *is* the name (for example AWS, RDS), use it as-is.
 - When a thing is usually spelled out (for example "blue-green deployment"), leave it spelled out.
   Don't introduce or adopt coined shorthand like "BGD": it's overly clever and unhelpful.
+
+## Always use the Oxford comma
+
+Without exception. Moreover, this is crucially important for anything you write on my behalf.
